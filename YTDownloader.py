@@ -22,7 +22,7 @@ def get_download_options():
 
     # Base options
     ydl_opts = {
-        'outtmpl': 'Mydownloads/%(title)s.%(ext)s', # Saves file as Video_Title.ext
+        'outtmpl': 'My_Downloads/%(title)s.%(ext)s', # Saves file as Video_Title.ext
         'noplaylist': True, # Don't download entire playlists
     }
     
